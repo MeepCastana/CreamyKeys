@@ -1,0 +1,4 @@
+pygame>=2.5
+pystray>=0.19
+Pillow>=10
+numpy>=1.26
